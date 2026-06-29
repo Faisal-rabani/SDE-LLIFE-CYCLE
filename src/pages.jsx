@@ -17,7 +17,7 @@ export const Home = ({ setCurrentPage }) => {
     <div className="page-enter" style={{ padding: '2rem 1.5rem', maxWidth: '1200px', margin: '0 auto', marginTop: '80px' }}>
       <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
         <span className="chip" style={{ border: '1px solid var(--accent-frontend)', color: 'var(--accent-frontend)' }}>100-Million Concept Expansion</span>
-        <h1 style={{ fontSize: '3.5rem', marginTop: '1rem', marginBottom: '1rem' }}>
+        <h1 className="hero-title" style={{ marginTop: '1rem', marginBottom: '1rem' }}>
           How <span className="gradient-text">Software</span> Works
         </h1>
         <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', maxWidth: '700px', margin: '0 auto' }}>

@@ -281,3 +281,36 @@ tr:hover td {
   from { transform: rotate(360deg); }
   to { transform: rotate(0deg); }
 }
+
+/* --- MOBILE RESPONSIVENESS UTILITIES --- */
+.hidden { display: none; }
+
+.hero-title {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .md\:block { display: block; }
+  .md\:flex { display: flex; }
+  .md\:hidden { display: none; }
+  .hero-title { font-size: 3.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+
+/* Layout padding adjustments for mobile */
+@media (max-width: 600px) {
+  .page-enter {
+    padding: 1rem !important;
+  }
+  .glass-card {
+    padding: 1.2rem !important;
+  }
+  .glass-panel {
+    padding: 1rem !important;
+  }
+}
+
